@@ -1,0 +1,18 @@
+{
+  "name": "ঘরের হিসাব",
+  "short_name": "ঘরের হিসাব",
+  "lang": "bn",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f172a",
+  "description": "ঘরের জিনিসপত্রের দাম ও খরচ হিসাব রাখার অফলাইন অ্যাপ",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

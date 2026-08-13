@@ -1,23 +1,12 @@
-# 🏠 ঘরের হিসাব
+# ঘরের হিসাব — Offline App
 
-বাংলা ভাষার ছোট্ট household expense tracker + calculator।
+এই সংস্করণটি ইন্টারনেট ছাড়া ব্যবহার করার জন্য তৈরি করা হয়েছে।
 
-## ফিচার
-- পণ্য, পরিমাণ, একক, তারিখ ও প্রতি এককের দাম যোগ
-- মোট খরচ ও আজকের খরচ
-- Search
-- Delete / Clear all
-- Built-in calculator: +, -, ×, ÷, %, parentheses
-- LocalStorage — ব্রাউজারেই ডেটা সংরক্ষণ
-- Mobile responsive
-
-## চালানো
-`index.html` ব্রাউজারে খুললেই চলবে।
+## ব্যবহার
+- `index.html` ব্রাউজারে খুললে অ্যাপের UI দেখা যাবে।
+- Android/Chrome-এ PWA হিসেবে Install করতে চাইলে অ্যাপটি আগে HTTPS ওয়েবসাইটে (যেমন GitHub Pages) প্রকাশ করুন; প্রথমবার অনলাইনে খুলে Install/Add to Home screen দিন।
+- এরপর অ্যাপের HTML/CSS/JS, Calculator এবং LocalStorage হিসাব অফলাইনে কাজ করবে।
+- হিসাবগুলো ডিভাইসের ব্রাউজারের LocalStorage-এ থাকে।
 
 ## GitHub Pages
-1. এই project GitHub repository-তে upload করুন।
-2. Settings → Pages → Deploy from branch নির্বাচন করুন।
-3. Branch হিসেবে `main` এবং folder হিসেবে `/root` নির্বাচন করুন।
-4. Save করুন।
-
-কোনো backend দরকার নেই।
+এই ফোল্ডারের সব ফাইল repository-র root-এ upload/replace করুন। `sw.js` এবং `manifest.json` অবশ্যই একই folder-এ থাকতে হবে।
